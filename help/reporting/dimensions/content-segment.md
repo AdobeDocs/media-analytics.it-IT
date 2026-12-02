@@ -17,9 +17,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: beb51916dece77213e1b7346573c4377d62d2b2c
+source-git-commit: bad0ecbec0828ba29bd2dc151644c08aab9d2a01
 workflow-type: tm+mt
-source-wordcount: '200'
+source-wordcount: '197'
 ht-degree: 7%
 ---
 
@@ -44,4 +44,4 @@ Il segmento di contenuto viene calcolato dal backend multimediale in base ai val
 
 ## Elementi dimensionali
 
-Ogni elemento è un intervallo di stringhe che include i valori della testina di riproduzione visualizzati durante una sessione (ad esempio, `[0-5]`, `[5-10]`, `[10-15]`). La granularità è fissata a cinque minuti.
+Ogni elemento è un intervallo di stringhe i cui limiti sono i valori minimi e massimi della testina di riproduzione visualizzati durante la sessione di riproduzione.
